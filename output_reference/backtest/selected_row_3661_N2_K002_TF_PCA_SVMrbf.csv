@@ -1,0 +1,2 @@
+﻿stock_id,stock_name,dataset_name,N,K,feature_type,pca_used,model_name,raw_article_count,labeled_total_before_drop,neutral_count,binary_labeled_after_drop,labeled_up,labeled_down,processed_article_count,static_train_count,static_test_count,trade_days,trade_ratio,confusion_matrix,accuracy,precision_up,recall_up,f1_up
+3661,世芯 / Alchip,articles_3661_N2_K002,2,0.02,TF,True,SVM rbf,6024,3806,0,3806,2258,1548,3779,3044,762,229,0.661849710982659,"[[94, 37], [49, 49]]",0.6244541484716157,0.6573426573426573,0.7175572519083969,0.6861313868613139
